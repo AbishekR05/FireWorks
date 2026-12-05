@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node / Build
+node_modules/
+dist/
+dist-ssr/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db

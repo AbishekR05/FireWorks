@@ -42,7 +42,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
       onClick={onClose}
     >
       <div
-        className="relative max-h-[92dvh] w-full max-w-4xl overflow-y-auto border-t border-stone-300 bg-[#FAFAF9] p-5 shadow-2xl sm:max-h-[90vh] sm:border sm:p-8 lg:p-10"
+        className="relative max-h-[92dvh] w-full max-w-4xl overflow-y-auto border-t border-stone-300 bg-[#FAFAF9] p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl sm:max-h-[90vh] sm:border sm:p-8 lg:p-10"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4 border-b border-stone-200 pb-4 sm:pb-5">
@@ -68,8 +68,8 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
           </button>
         </div>
 
-        <div className="mt-6 grid gap-6 sm:mt-7 sm:gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-5">
+        <div className="mt-6 grid gap-6 sm:mt-7 sm:gap-8 md:grid-cols-12">
+          <div className="md:col-span-5">
             <ProductPlaceholderImage
               label={product.placeholderVisual.label}
               sku={product.sku}
@@ -79,7 +79,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             />
           </div>
 
-          <div className="space-y-5 sm:space-y-6 lg:col-span-7">
+          <div className="space-y-5 sm:space-y-6 md:col-span-7">
             <p className="text-sm leading-[1.75] font-light text-[#44403C] sm:text-base sm:leading-[1.8]">
               {product.description}
             </p>

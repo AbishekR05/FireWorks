@@ -61,7 +61,7 @@ export function CatalogueFilters({
 
       {/* Horizontal scroll on mobile phones, clean wrap on tablet/desktop */}
       <div
-        className="-mx-4 flex flex-nowrap gap-x-6 overflow-x-auto border-b border-stone-200/80 px-4 sm:mx-0 sm:flex-wrap sm:gap-x-7 sm:gap-y-2 sm:overflow-visible sm:px-0"
+        className="no-scrollbar -mx-4 flex flex-nowrap gap-x-6 overflow-x-auto border-b border-stone-200/80 px-4 sm:mx-0 sm:flex-wrap sm:gap-x-7 sm:gap-y-2 sm:overflow-visible sm:px-0"
         role="tablist"
         aria-label="Filter products by category"
       >

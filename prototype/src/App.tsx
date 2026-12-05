@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'react';
-import { SearchX } from 'lucide-react';
 import { AboutSection } from './components/AboutSection';
 import { CatalogueFilters } from './components/CatalogueFilters';
 import { Footer } from './components/Footer';
@@ -64,7 +63,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen max-w-full overflow-x-hidden bg-[#FAFAFA] text-[#09090B]">
+    <div className="min-h-screen max-w-full overflow-x-hidden bg-[#FAFAF9] text-[#0C0A09]">
       <Header />
 
       <main>
@@ -75,15 +74,21 @@ export function App() {
 
         <section
           id="catalogue"
-          className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8"
+          className="mx-auto max-w-7xl px-4 py-14 sm:px-8 sm:py-20 lg:px-10 lg:py-24"
         >
-          <div className="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div className="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight text-zinc-950 sm:text-3xl">
+              <div className="flex items-center gap-3">
+                <span className="h-px w-6 bg-[#B48327]" aria-hidden="true" />
+                <span className="text-[11px] font-medium tracking-[0.22em] text-[#78716C] uppercase">
+                  Collection
+                </span>
+              </div>
+              <h2 className="mt-3 font-serif text-3xl font-normal tracking-tight text-[#0C0A09] sm:text-4xl">
                 Product Catalogue
               </h2>
               {activeCategoryInfo && (
-                <p className="mt-1.5 text-sm text-zinc-600">
+                <p className="mt-2 text-sm font-light text-[#57534E]">
                   {activeCategoryInfo.description}
                 </p>
               )}
@@ -101,7 +106,7 @@ export function App() {
           />
 
           {filteredProducts.length > 0 ? (
-            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-8 grid grid-cols-1 gap-5 sm:mt-10 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-7">
               {filteredProducts.map((product) => (
                 <ProductCard
                   key={product.id}
@@ -111,21 +116,18 @@ export function App() {
               ))}
             </div>
           ) : (
-            <div className="mt-10 flex flex-col items-center justify-center rounded-2xl border border-dashed border-zinc-300 bg-white px-6 py-16 text-center">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-zinc-100 text-zinc-500">
-                <SearchX className="h-5 w-5" aria-hidden="true" />
-              </span>
-              <h3 className="mt-4 text-base font-semibold text-zinc-900">
-                No matching products found
+            <div className="mt-12 border border-stone-300 bg-white px-6 py-16 text-center">
+              <h3 className="font-serif text-2xl font-normal text-[#1C1917]">
+                No matching entries found
               </h3>
-              <p className="mt-1.5 max-w-md text-sm text-zinc-600">
-                Try clearing your search term or switching back to all categories to view
-                the full mock catalogue.
+              <p className="mx-auto mt-2 max-w-md text-sm font-light text-[#57534E]">
+                Clear your search query or return to all collections to view the complete
+                mock catalogue.
               </p>
               <button
                 type="button"
                 onClick={handleResetFilters}
-                className="mt-5 cursor-pointer rounded-full bg-zinc-900 px-5 py-2.5 text-xs font-medium text-white transition-colors hover:bg-zinc-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                className="mt-6 cursor-pointer bg-[#1C1917] px-6 py-2.5 text-xs font-medium tracking-[0.16em] text-[#FAFAF9] uppercase transition-colors hover:bg-[#44403C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C1917] focus-visible:ring-offset-2"
               >
                 Reset Filters
               </button>

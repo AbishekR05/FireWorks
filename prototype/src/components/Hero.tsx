@@ -1,4 +1,4 @@
-import { ArrowDownRight, ShieldCheck, MessageCircle } from 'lucide-react';
+import { ArrowDown, Shield } from 'lucide-react';
 import { PLACEHOLDER_CATALOGUE_META } from '../data/mockProducts';
 
 interface HeroProps {
@@ -8,69 +8,77 @@ interface HeroProps {
 
 export function Hero({ totalProducts, totalCategories }: HeroProps) {
   return (
-    <section
-      id="top"
-      className="border-b border-zinc-200 bg-white"
-    >
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-        <div className="grid items-end gap-10 lg:grid-cols-12">
+    <section id="top" className="border-b border-stone-200/90 bg-[#F5F4F0]">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-8 sm:py-20 lg:px-10 lg:py-32">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-12">
           <div className="lg:col-span-8">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1.5 text-xs font-medium text-zinc-600">
-              <span className="h-1.5 w-1.5 rounded-full bg-zinc-900" aria-hidden="true" />
-              Informational Product Catalogue — Prototype
+            <div className="mb-5 flex items-center gap-3 sm:mb-7">
+              <span className="h-px w-8 bg-[#B48327]" aria-hidden="true" />
+              <span className="text-[11px] font-medium tracking-[0.2em] text-[#57534E] uppercase sm:tracking-[0.22em]">
+                Curated Product Lookbook · Prototype
+              </span>
             </div>
-            <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-zinc-950 sm:text-5xl sm:leading-[1.12]">
-              Crafted outdoor fireworks, presented with clarity and care.
+
+            <h1 className="font-serif text-[clamp(2.25rem,6vw,4.75rem)] leading-[1.06] font-normal tracking-[-0.02em] text-[#0C0A09]">
+              Light, craft, and <span className="italic text-[#44403C]">celebration</span>
+              <br className="hidden sm:block" /> presented in quiet detail.
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-600 sm:text-lg">
-              Explore our product range by category, inspect packaging specifications and
-              illustrative safety guidance, and reach out directly via WhatsApp for product
-              enquiries.
+
+            <p className="mt-5 max-w-xl text-base leading-[1.7] font-light text-[#57534E] sm:mt-7 sm:text-lg sm:leading-[1.75]">
+              An informational showcase of outdoor fireworks—organised by category,
+              packaging specification, and illustrative safety guidance, with direct
+              WhatsApp enquiries.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+
+            <div className="mt-8 flex flex-col items-stretch gap-4 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
               <a
                 href="#catalogue"
-                className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-zinc-900 px-6 py-3 text-sm font-medium text-white transition-colors duration-150 hover:bg-zinc-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                className="inline-flex min-h-[48px] cursor-pointer items-center justify-center gap-3 bg-[#1C1917] px-7 py-3.5 text-xs font-medium tracking-[0.18em] text-[#FAFAF9] uppercase transition-colors duration-200 hover:bg-[#44403C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C1917] focus-visible:ring-offset-2"
               >
-                Explore Products
-                <ArrowDownRight className="h-4 w-4" aria-hidden="true" />
+                Explore the Catalogue
+                <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
               <a
                 href="#safety"
-                className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-medium text-zinc-800 transition-colors duration-150 hover:border-zinc-400 hover:bg-zinc-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                className="inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 border border-stone-300 px-5 py-2.5 text-xs font-medium tracking-[0.16em] text-[#44403C] uppercase transition-colors duration-200 hover:border-[#1C1917] hover:text-[#1C1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C1917] focus-visible:ring-offset-2 sm:min-h-0 sm:border-0 sm:border-b sm:border-stone-400 sm:px-0 sm:py-0 sm:pb-1"
               >
-                <ShieldCheck className="h-4 w-4 text-zinc-600" aria-hidden="true" />
-                Safety Guidance
+                <Shield className="h-3.5 w-3.5 text-[#B48327]" aria-hidden="true" />
+                Safety Protocol
               </a>
             </div>
           </div>
 
           <div className="lg:col-span-4">
-            <div className="rounded-2xl border border-zinc-200 bg-[#FAFAFA] p-6">
-              <p className="text-xs font-semibold tracking-wider text-zinc-500 uppercase">
-                Catalogue Snapshot
-              </p>
-              <dl className="mt-4 grid grid-cols-2 gap-4 border-b border-zinc-200 pb-4">
+            <div className="border border-stone-300/80 bg-[#FAFAF9] p-5 sm:p-7">
+              <div className="flex items-center justify-between border-b border-stone-200 pb-3.5 sm:pb-4">
+                <span className="text-[10px] font-medium tracking-[0.22em] text-[#78716C] uppercase">
+                  Edition Index
+                </span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#B48327]" aria-hidden="true" />
+              </div>
+
+              <dl className="mt-4 grid grid-cols-2 gap-6 border-b border-stone-200 pb-4 sm:mt-5 sm:pb-5">
                 <div>
-                  <dt className="text-xs text-zinc-500">Mock Items</dt>
-                  <dd className="mt-1 text-2xl font-semibold tracking-tight text-zinc-900">
-                    {totalProducts}
+                  <dt className="text-[11px] tracking-[0.14em] text-[#78716C] uppercase">
+                    Catalogue Items
+                  </dt>
+                  <dd className="mt-1 font-serif text-3xl font-medium text-[#1C1917]">
+                    {totalProducts.toString().padStart(2, '0')}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-zinc-500">Categories</dt>
-                  <dd className="mt-1 text-2xl font-semibold tracking-tight text-zinc-900">
-                    {totalCategories}
+                  <dt className="text-[11px] tracking-[0.14em] text-[#78716C] uppercase">
+                    Collections
+                  </dt>
+                  <dd className="mt-1 font-serif text-3xl font-medium text-[#1C1917]">
+                    {totalCategories.toString().padStart(2, '0')}
                   </dd>
                 </div>
               </dl>
-              <div className="mt-4 flex items-start gap-2.5 text-xs leading-relaxed text-zinc-600">
-                <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-zinc-500" aria-hidden="true" />
-                <span>
-                  Enquiry-only showcase — no online checkout.{' '}
-                  {PLACEHOLDER_CATALOGUE_META.prototypeNotice}
-                </span>
-              </div>
+
+              <p className="mt-4 text-xs leading-relaxed font-light text-[#57534E] sm:mt-5">
+                {PLACEHOLDER_CATALOGUE_META.prototypeNotice}
+              </p>
             </div>
           </div>
         </div>

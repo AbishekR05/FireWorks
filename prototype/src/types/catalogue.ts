@@ -8,6 +8,7 @@ export type CategoryId =
 
 export interface CategoryInfo {
   id: CategoryId;
+  slug: string;
   label: string;
   description: string;
 }
@@ -16,6 +17,7 @@ export type PlaceholderTone = 'stone' | 'zinc' | 'slate' | 'neutral' | 'warm';
 
 export interface Product {
   id: string;
+  slug: string;
   sku: string;
   name: string;
   category: Exclude<CategoryId, 'all'>;
@@ -28,6 +30,8 @@ export interface Product {
   safetyClassification: string;
   safetyWarning?: string;
   imageAlt: string;
+  featured?: boolean;
+  galleryLabels: string[];
   placeholderVisual: {
     label: string;
     tone: PlaceholderTone;

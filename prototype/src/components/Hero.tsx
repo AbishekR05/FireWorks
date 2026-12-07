@@ -1,4 +1,5 @@
-import { ArrowDown, Shield } from 'lucide-react';
+import { ArrowRight, Shield } from 'lucide-react';
+import { Link } from '../lib/router';
 import { PLACEHOLDER_CATALOGUE_META } from '../data/mockProducts';
 
 interface HeroProps {
@@ -11,7 +12,7 @@ export function Hero({ totalProducts, totalCategories }: HeroProps) {
     <section id="top" className="border-b border-stone-200/90 bg-[#F5F4F0]">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-8 sm:py-20 lg:px-10 lg:py-32">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-12">
-          <div className="lg:col-span-8">
+          <div className="animate-fade-up lg:col-span-8">
             <div className="mb-5 flex items-center gap-3 sm:mb-7">
               <span className="h-px w-8 bg-[#B48327]" aria-hidden="true" />
               <span className="text-[11px] font-medium tracking-[0.2em] text-[#57534E] uppercase sm:tracking-[0.22em]">
@@ -31,24 +32,27 @@ export function Hero({ totalProducts, totalCategories }: HeroProps) {
             </p>
 
             <div className="mt-8 flex flex-col items-stretch gap-4 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
-              <a
-                href="#catalogue"
+              <Link
+                to="/catalogue"
                 className="inline-flex min-h-[48px] cursor-pointer items-center justify-center gap-3 bg-[#1C1917] px-7 py-3.5 text-xs font-medium tracking-[0.18em] text-[#FAFAF9] uppercase transition-colors duration-200 hover:bg-[#44403C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C1917] focus-visible:ring-offset-2"
               >
                 Explore the Catalogue
-                <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
-              <a
-                href="#safety"
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+              <Link
+                to="/safety"
                 className="inline-flex min-h-[44px] cursor-pointer items-center justify-center gap-2 border border-stone-300 px-5 py-2.5 text-xs font-medium tracking-[0.16em] text-[#44403C] uppercase transition-colors duration-200 hover:border-[#1C1917] hover:text-[#1C1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C1917] focus-visible:ring-offset-2 sm:min-h-0 sm:border-0 sm:border-b sm:border-stone-400 sm:px-0 sm:py-0 sm:pb-1"
               >
                 <Shield className="h-3.5 w-3.5 text-[#B48327]" aria-hidden="true" />
                 Safety Protocol
-              </a>
+              </Link>
             </div>
           </div>
 
-          <div className="lg:col-span-4">
+          <div
+            className="animate-fade-up lg:col-span-4"
+            style={{ animationDelay: '90ms' }}
+          >
             <div className="border border-stone-300/80 bg-[#FAFAF9] p-5 sm:p-7">
               <div className="flex items-center justify-between border-b border-stone-200 pb-3.5 sm:pb-4">
                 <span className="text-[10px] font-medium tracking-[0.22em] text-[#78716C] uppercase">

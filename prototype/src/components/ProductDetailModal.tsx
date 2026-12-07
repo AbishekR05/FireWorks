@@ -35,14 +35,14 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-[#0C0A09]/55 p-0 backdrop-blur-xs sm:items-center sm:p-6"
+      className="animate-fade-in fixed inset-0 z-50 flex items-end justify-center bg-[#0C0A09]/55 p-0 backdrop-blur-xs sm:items-center sm:p-6"
       role="dialog"
       aria-modal="true"
       aria-labelledby="product-modal-title"
       onClick={onClose}
     >
       <div
-        className="relative max-h-[92dvh] w-full max-w-4xl overflow-y-auto border-t border-stone-300 bg-[#FAFAF9] p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl sm:max-h-[90vh] sm:border sm:p-8 lg:p-10"
+        className="animate-modal-panel relative max-h-[92dvh] w-full max-w-4xl overflow-y-auto border-t border-stone-300 bg-[#FAFAF9] p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl sm:max-h-[90vh] sm:border sm:p-8 lg:p-10"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4 border-b border-stone-200 pb-4 sm:pb-5">
